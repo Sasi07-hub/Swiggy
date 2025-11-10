@@ -1,0 +1,698 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="./swiggywebpage.css">
+    </head>
+    <body>
+        <div class="rtx">
+
+        
+      <div> 
+      <img width="140px" src="../image/swiggy_logo_white.png" alt="swiggy logo" class="sw"></div>
+        <header class="navbar">
+            <div class="aa"></div>
+                
+                    <font color="white"><div class="ww">Swiggy Corporate</div>
+                    <div class="bb">Partner with us</div>
+                    <div class="boxes">Get the app 
+                      <div class="symbol">&#8599;</div>
+                    </div>
+                    <div>                       
+                        
+                        <button type="submit" class="sign">Sign In</button>
+                    </div></font>
+                
+
+        </header>
+        <section class="hh">
+            <h1><font color="white">Order food & groceries.Discover<br></h1>
+            <h1>best restaurents.Swiggy it!</h1>
+           <div class="searchboxxx">
+                
+               <input type="text" placeholder="Enter your location">
+                
+                <option>Banglore</option>
+                <option>Hyderabad</option>
+                <option>Mumbai</option>
+                
+            
+            </div>
+            <div>
+            <input type="text" placeholder="search for restaurents.items or more" class="ma">
+            </div>
+
+          
+                
+            
+                
+                <div class="box1">
+                <h2 class="food">FOOD DELIVERY</h2>
+            
+                <h4 class="res">FROM  RESTAURENTS</h4>
+                <p class="off">UPTO 60% OFF</p>
+                
+
+              <img src="../image/swiggy33 copy.png" class="img1">
+
+                </div>
+               
+               
+                <div class="box2">
+                <h2 class="insta">INSTAMART</h2>
+                <h4 class="groc">INSTANT GROCERY</h4>
+                <p class="off2">UPTO 60% OFF</p>
+                <img src="../image/swiggy1 copy.png" class="img2">
+                </div>
+                
+                
+                    <div class="box3">
+                <h2 class="dine">DINEOUT</h2>
+                <h4 class="eat">EAT OUT & SAVE MORE</h4>
+                <p class="off3">UPTO 60% OFF</p>
+                <img src="../image/swiggy22 copy.png" class="img3">
+            </div>
+            <div class="yy">
+                <img src="../image/veggies.png">
+            </div>
+            <div class="zz">
+                <img src="../image/Sushi.png">  
+            </div>
+        
+        </div>
+            <section class="food-section">
+        <h2>Order our best food options</h2>
+
+
+        <div class="slider-wrapper">
+        <button class="slide-btn left">&#8592;</button>
+        
+            <div class="slider-container">
+            <div class="slider-track">
+            
+            <div class="food-row">
+                <div class="food-item"><img src="../image/Biryani copy.png"><p>Biriyani</p></div>
+                <div class="food-item"><img src="../image/pizza copy.png"><p>Pizza</p></div>
+                <div class="food-item"><img src="../image/rolls copy.png"><p>Rolls</p></div>
+                <div class="food-item"><img src="../image/Cake copy.png"><p>Cake</p></div>
+                <div class="food-item"><img src="../image/Burger copy.png"><p>Burger</p></div>
+                <div class="food-item"><img src="../image/shawarma copy.png"><p>Shawarma</p></div>
+                <div class="food-item"><img src="../image/Chinese copy.png"><p>Chineese</p></div>
+                <div class="food-item"><img src="../image/samosa copy.png"><p>Samosa</p></div>
+                <div class="food-item"><img src="../image/pureveg copy.png"><p>Pure Veg</p></div>
+                <div class="food-item"><img src="../image/Momo copy.png"><p>Momos</p></div>
+                
+            </div>
+
+            
+            <div class="food-row">
+                <div class="food-item"><img src="../image/southindian copy.png"><p>South Indian</p></div>
+                <div class="food-item"><img src="../image/Noodles copy.png"><p>Noodles</p></div>
+                <div class="food-item"><img src="../image/shake copy.png"><p>Shake</p></div>
+                <div class="food-item"><img src="../image/pavbaji copy.png"><p>Pavbaji</p></div>
+                <div class="food-item"><img src="../image/Dosa copy.png"><p>Dosa</p></div>
+                <div class="food-item"><img src="../image/Pasta copy.png"><p>Pasta</p></div>
+                <div class="food-item"><img src="../image/Cutlet copy.png"><p>Cutlet</p></div>
+                <div class="food-item"><img src="../image/Pastry copy.png"><p>Pastry</p></div>
+                <div class="food-item"><img src="../image/salad copy.png"><p>Salad</p></div>
+                <div class="food-item"><img src="../image/Idli copy.png"><p>Idli</p></div>
+              
+
+          
+            </div></div>
+        </div>
+
+        <button class="slide-btn right">&#8594;</button>
+        </div>
+    </section>
+
+    <script>
+        const sliderTrack = document.querySelector('.slider-track');
+        const rightBtn = document.querySelector('.slide-btn.right');
+        const leftBtn = document.querySelector('.slide-btn.left');
+        let position = 0;
+
+    
+        const slideDistance = 720;
+
+        rightBtn.addEventListener('click', () => {
+        position = Math.max(position - slideDistance, -slideDistance); 
+        sliderTrack.style.transform = `translateX(${position}px)`;
+        });
+
+        leftBtn.addEventListener('click', () => {
+        position = Math.min(position + slideDistance, 0); 
+        sliderTrack.style.transform = `translateX(${position}px)`;
+        });
+    </script>
+
+<section class="instamart-section">
+  <h2>Shop groceries on Instamart</h2>
+  <div class="slider-wrapper">
+    <button class="button left">&#8592;</button>
+    <div class="container">
+      <div class="track">
+        <div class="items-row">
+
+
+                    <div class="home items"><img src="../image/freshvegetables"><p>Fresh Vegetables</p></div>
+                    <div class="home items"><img src="../image/freshfruits"><p>Fresh Fruits</p></div>
+                    <div class="home items"><img src="../image/dairy"><p>Dairy Bread and Eggs</p></div>
+                    <div class="home items"><img src="../image/rice"><p>Rice,Aata and Dals</p></div>
+                    <div class="home items"><img src="../image/masalas"><p>Masals and Dryfruits</p></div>
+                    <div class="home items"><img src="../image/oil"><p>Oils and Ghee</p></div>
+                    <div class="home items"><img src="../image/munchies"><p>Munchies</p></div>
+                    <div class="home items"><img src="../image/icecream"><p>Sweet Tooth</p></div>
+                    <div class="home items"><img src="../image/drinks"><p>Cool Drinks and Juices</p></div>
+                    <div class="home items"><img src="../image/biscuit"><p>Biscuits and Cakes</p></div>
+                    <div class="home items"><img src="../image/fries"><p>Instant and Frozen Food</p></div>
+                    <div class="home items"><img src="../image/meat"><p>Meat and Sea Food</p></div>
+                    <div class="home items"><img src="../image/cereals"><p>Cereals and Breakfast</p></div>
+                    <div class="home items"><img src="../image/sauces"><p>Sauces and Spreads</p></div>
+                    <div class="home items"><img src="../image/cleaning"><p>Cleaning Essentials</p></div>
+                    <div class="home items"><img src="../image/pharma"><p>Pharma and Hygeine</p></div>
+                    <div class="home items"><img src="../image/shampoos"><p>Bath,Body and Hair</p></div>
+                    <div class="home items"><img src="../image/nicotex"><p>Paan Corner</p></div>
+                    <div class="home items"><img src="../image/home"><p>Home and Kitchen</p></div>
+                    <div class="home items"><img src="../image/electricals"><p>Office and Electricals</p></div>
+                    <div class="home items"><img src="../image/babycare"><p>Baby Care</p></div>
+                    <div class="home items"><img src="../image/petfood"><p>Pet Supplies</div>
+                    <div class="home items"><img src="../image/grooming"><p>Beauty and Grooming</p></div>
+                    <div class="home items"><img src="../image/tea"><p>Tea and Cofee</p></div>
+                    </div>
+                 </div>
+                </div>
+                <button class="button right">&#8594;</button>
+        </div>
+    </section>
+
+ // improved JS with dynamic scroll amount and disabled state handling
+   <script>
+document.addEventListener('DOMContentLoaded', () => {
+  const slider = document.querySelector('.track');
+  const leftBtn = document.querySelector('.button.left');
+  const rightBtn = document.querySelector('.button.right');
+
+  if (!slider || !leftBtn || !rightBtn) {
+    console.error('Slider or buttons not found.');
+    return;
+  }
+
+  // How far to scroll each click (80% of visible width)
+  const getScrollAmount = () => Math.round(slider.clientWidth * 0.8);
+  const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+
+  // Enable/disable buttons based on scroll position
+  function updateButtons() {
+    const eps = 2;
+    leftBtn.disabled = slider.scrollLeft <= eps;
+    rightBtn.disabled = slider.scrollLeft + slider.clientWidth >= slider.scrollWidth - eps;
+  }
+
+  // Scroll right
+  rightBtn.addEventListener('click', () => {
+    const amount = getScrollAmount();
+    const target = clamp(slider.scrollLeft + amount, 0, slider.scrollWidth - slider.clientWidth);
+    slider.scrollTo({ left: target, behavior: 'smooth' });
+  });
+
+  // Scroll left
+  leftBtn.addEventListener('click', () => {
+    const amount = getScrollAmount();
+    const target = clamp(slider.scrollLeft - amount, 0, slider.scrollWidth - slider.clientWidth);
+    slider.scrollTo({ left: target, behavior: 'smooth' });
+  });
+
+  // Update button states while scrolling
+  let rafId = null;
+  slider.addEventListener('scroll', () => {
+    if (rafId) cancelAnimationFrame(rafId);
+    rafId = requestAnimationFrame(() => {
+      updateButtons();
+      rafId = null;
+    });
+  });
+
+  // Keyboard arrow navigation
+  slider.setAttribute('tabindex', '0');
+  slider.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight') { rightBtn.click(); e.preventDefault(); }
+    if (e.key === 'ArrowLeft')  { leftBtn.click(); e.preventDefault(); }
+  });
+
+  updateButtons();
+});
+</script>
+
+
+
+        
+               
+
+    <section class="dineout-section">
+    <h2>Discover best restaurants on Dineout</h2>
+
+    <div class="containerrs">
+      <button class="sliderrs-btn left">&#8592;</button>
+
+
+      <div class="sliderrs">
+        <div class="card">
+          <img src="../image/mocha.JPG" alt="Mocha House">
+          <div class="info">
+            <h3>Mocha House Best Cafe</h3>
+            <p>Continental / Chinese</p> <p>Bilekahalli,Bangalor</p>
+            <div class="rr">&#x20B9;
+400 for two <br>11.3km</div>
+            <div class="offer">Up to 10% off with bank offers</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="../image/lakeview.JPG" alt="Lakeview Milk Bar">
+          <div class="info">
+            <h3>Lakeview Milk Bar</h3>
+            <p>Continental / Desserts</p><p>MG Road, Bangalore</p>
+            <div class="rr">&#x20B9;1000 for two<br>3km</div>
+            <div class="offer">Flat 10% off on walk-in</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="../image/street.JPG" alt="Street Storyss">
+          <div class="info">
+            <h3>Street Storyss</h3>
+            <p>Modern Indian / Street Food</p><p>Forum,Bangalore</p>
+            <div class="rr">&#x20B9;1000 for two<br>2.8km</div>
+            <div class="offer">Flat 10% off on pre-booking</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="../image/one8.webp" alt="one8 Commune">
+          <div class="info">
+            <h3>one8 Commune</h3>
+            <p>Modern Indian / Indian</p><p>Rathnam Comp,Bengalore</p>
+            <div class="rr">&#x20B9;3000 for two<br>1.5 km</div>
+            <div class="offer">Flat 15% off on pre-booking</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="../image/cafenoir.JPG" alt="Cafe Noir">
+          <div class="info">
+            <h3>Cafe Noir</h3>
+            <p>Continental / European</p><p>UB city,Bangalore</p>
+            <div class="rr">$1500 for two<br>4.5 km</div>
+            <div class="offer">Flat 10% off on dining</div>
+          </div>
+          </div>
+          <div class="card">
+            <img src="../image/cbd.JPG" alt="CBD-Central Bar District">
+            <div class="info">
+              <h3>CBD-Central Hall</h3>
+            <p>North Indian / South Indian</p><p>Church Str,Bangalore</p>
+            <div class="rr">&#x20B9;1000 for two<br>2.7km</div>
+            <div class="offer">Flat 20% off on pre-booking</div>
+          </div>
+          </div>
+
+           <div class="card">
+            <img src="../image/toscano.jpg" alt="Toscano">
+            <div class="info">
+              <h3>Toscano</h3>
+            <p>Italian / pasta</p><p>UB City,Bangalore</p>
+            <div class="rr">&#x20B9;1800 for two<br>1km</div>
+            <div class="offer">flat 10% off on pre booking</div>
+           </div>
+           </div>
+
+           <div class="card">
+            <img src="../image/kazan.JPG" alt="Kazan Japaneese Ramen">
+            <div class="info">
+              <h3>Kazaan</h3>
+            <p>Asia / Japaneese </p><p>UB City,Bangalore</p>
+            <div class="rr">&#x20B9;800 for tw0<br>3km</div>
+            <div class="offer">flat 10% off on pre booking</div>
+           </div>
+           </div>
+              
+           <div class="card">
+            <img src="../image/soda.jpg" alt="Soda Bottle Open wala">
+            <div class="info">
+              <h3>Soda Bottle</h3>
+            <p>Iranian / Parsi</p><p>Lavele road,Bangalore</p>
+            <div class="rr">&#x20B9;1500 for two<br>1.2km</div>
+            <div class="offer">flat 10% off on pre booking</div>
+           </div>
+           </div>
+
+           <div class="card">
+            <img src="../image/native.JPG" alt="Native Table At Go Native">
+            <div class="info">
+              <h3>Native Table</h3>
+            <p>Healthy Food</p><p>Forum Mall,Bengalore</p>
+            <div class="rr">&#x20B9;1800 foe two<br>3km</div>
+            <div class="offer">flat 10% off on pre booking</div>
+           </div>
+           </div>
+
+           <div class="card">
+            <img src="../image/dosta.JPG" alt="Dastarkhan">
+            <div class="info">
+              <h3>Dastarkhan</h3>
+            <p>Biriyani / Mughlai</p><p>Fraze Town,Bangalore</p>
+            <div class="rr">&#x20B9;800 for two<br>4.4km</div>
+            <div class="offer">flat 10% off on pre booking</div>
+           </div>
+           </div>
+
+           <div class="card">
+            <img src="../image/jalebbi.PNG" alt="Jallebi">
+            <div class="info">
+              <h3>Jallebi</h3>
+            <p>Mughlai / North Indian</p><p>Prest Center,Bangalore</p>
+            <div class="rr">&#x20B9;1500 for two<br> 1.6km</div>
+            <div class="offer">flat 10% off on pre booking</div>
+           </div>
+           </div>
+
+           <div class="card">
+            <img src="../image/jw.JPG" alt="JW-Kitchen">
+            <div class="info">
+              <h3>JW Kitchen</h3>
+            <p>Multi cuisain / Bewerages </p><p> Mariatt Hotel,Bangalore</p>
+            <div class="rr">&#x20B9;5200 for two <br> 0.9km</div>
+            <div class="offer">flat 10% off on pre booking</div>
+           </div>
+           </div>
+
+           <div class="card">
+            <img src="../image/spterrace.JPG" alt="Spice Terrace-Jw Marriat">
+            <div class="info">
+              <h3>Spice Terrace</h3>
+            <p>Mughlai / North Indian</p><p>Marriat Hotel,Bangalore</p> 
+            <div class="rr">&#x20B9;3900 for two <br> 1km</div>
+             <div class="offer">flat 10% off on pre booking</div>
+            </div>
+            </div>
+        
+            <div class="card">
+            <img src="../image/flo.jpg" alt="Flo">
+            <div class="info">
+              <h3>FLO</h3>
+            <p>Bar food / Beverages</p> <p>Church Street,Bangalore</p>
+            <div class="rr">&#x20B9;2000 for two <br> 2.7km</div>
+             <div class="offer">flat 10% off on pre booking</div>
+            </div>
+            </div>
+
+            <div class="card">
+            <img src="../image/bbaking.JPG" alt="Bengaluru Baking">
+            <div class="info">
+              <h3>Bangalore Baking</h3>
+            <p>Bakery / Continentaln</p><p>Marriat Hotel,Bangalore</p> 
+            <div class="rr">&#x20B9;2500 for two <br> 1km</div>
+             <div class="offer">flat 10% off on pre booking</div>
+            </div>
+            </div>
+
+            <div class="card">
+            <img src="../image/kyba.PNG" alt="Kyba Visthara Hotel">
+            <div class="info">
+              <h3>Kyba</h3>
+            <p>Asian / Thai</p><p>Visthara Hotel,Bangalore</p> 
+            <div class="rr">&#x20B9;1500 for two <br> 10.2km</div>
+             <div class="offer">flat 10% off on pre booking</div>
+            </div>
+            </div>
+
+            <div class="card">
+            <img src="../image/nom-.png" alt="Nommad Pizza">
+            <div class="info">
+              <h3>Nommad Pizza</h3>
+            <p>Italian / Pizza</p><p>Indiranagar,Bangalore</p> 
+            <div class="rr">&#x20B9;2100 for two <br> 6.9km</div>
+            <div class="offer">flat 10% off on pre booking</div>
+            </div>
+            </div>
+
+            <div class="card">
+            <img src="../image/gabru.JPG" alt="Gabru Di Chaap">
+            <div class="info">
+              <h3>Gabru DI Chaap</h3>
+            <p>Kebab / North Indian Pizza</p><p>Indiranagar,Bangalore</p>
+            <div class="rr">&#x20B9;700 for two <br> 6.3km</div> 
+             <div class="offer">flat 10% off on pre booking</div>
+            </div>
+            </div>
+
+            <div class="card">
+            <img src="../image/sttorrys.jpg" alt="Street Storyys">
+            <div class="info">
+              <h3>Street Storys</h3>
+            <p>Modern Indian  / street Indian</p><p>Indiranagar,Bangalore</p> 
+            <div class="rr">&#x20B9;2500 for two <br> 6.2km</div>
+             <div class="offer">flat 10% off on pre booking</div>
+            </div>
+            </div>
+
+            <div class="card">
+            <img src="../image/alba.JPG" alt="Alba - JW Marriat Hotel">
+            <div class="info">
+            <h3>Alba</h3>
+            <p>European / Italian</p><p>Marriat Hotel,Bangalore</p> 
+            <div class="rr">&#x20B9;3000 for two <br>  1km</div>
+             <div class="offer">flat 10% off on pre booking</div>
+            </div>
+            </div>
+
+            <div class="card">
+            <img src="../image/kling.jpg" alt="King Brewary">
+            <div class="info">
+              <h3>King Brewary</h3>
+            <p>Bar Food / continental</p><p>Church Street,Bengalore</p>
+            <div class="rr">&#x20B9;1600 for two <br> 1.9km</div> 
+             <div class="offer">flat 10% off on pre booking</div>
+            </div>
+            </div>
+
+            <div class="card">
+            <img src="../image/merak.JPG" alt="The Merawk Brehouse">
+            <div class="info">
+              <h3>The Merawk Brehouse</h3>
+            <p>Finger Food / Continental</p><p>Marriat Hotek,Bengalore</p> 
+            <div class="rr">&#x20B9;2000 for two <br> 1km</div>
+             <div class="offer">flat 10% off on pre booking</div>
+            </div>
+            </div>
+
+            <div class="card">
+            <img src="../image/cahoots.JPG" alt="cahoots">
+            <div class="info">
+              <h3>Chaaots</h3>
+            <p>Bar Food / South Indian</p><p>UB city,Bengalore</p> 
+            <div class="rr">&#x20B9;2000 for two <br> 2.7km</div>
+             <div class="offer">flat 10% off on pre booking</div>
+            </div>
+            </div>
+
+            <div class="card">
+            <img src="../image/sanchez.JPG" alt="Sanchez">
+            <div class="info">
+              <h3>Sanchez</h3>
+            <p>Mexican / Tex Mex</p><p>Vittal Road,bengalore</p>
+            <div class="rr">&#x20B9;1800 for two <br> 1km</div> 
+             <div class="offer">flat 10% off on pre booking</div>
+            </div>
+            </div>
+
+            <div class="card">
+            <img src="../image/cahoots.JPG" alt="cahoots">
+            <div class="info">
+              <h3>Cahoots</h3>
+            <p>Bar Food / South Indian</p><p>Brigade Road,Bangalore</p>
+            <div class="rr">&#x20B9;2000 for two <br> 2.7km</div> 
+             <div class="offer">flat 10% off on pre booking</div>
+            </div>
+            </div>
+            </div>
+            
+             </div>
+      </div>
+
+    
+    </div>
+     <button class="slide-btn right">&#8594;</button>
+  </section>
+
+ <script>
+const sliderrs = document.querySelector('.sliderrs');
+const prevBtn = document.querySelector('.sliderrs-btn.left');
+const nextBtn = document.querySelector('.silde-btn.right');
+
+prevBtn.addEventListener('click', () => {
+  sliderrs.scrollBy({ left: 300, behavior: 'smooth' });
+});
+
+nextBtn.addEventListener('click', () => {
+  slidee.scrollBy({ left: -300, behavior: 'smooth' });
+});
+</script>
+
+
+  <section>
+    <div class="footer">
+      <img src="../image/swiggy.svg" class="s">
+      <span>Get The Swiggy App Now!</span>
+      <p>For best offers and discounts curated specially for you.</p>
+      <img src="../image/scanner.jpeg" class="nw">
+    </div>
+    
+  </section>
+
+  <section class="cities-section">
+    <div class="cities">
+      <h2>Cities With Food Delivery</h2>
+      <div class="cities-places">
+        <button>Order food online in Bangalore</button>
+        <button>Order food online in Gurgaon</button>
+        <button>Order food online in Hyderabad</button>
+        <button>Order food online in Delhi</button>
+        <button>Order food online in Mumbai </button>
+        <button>Order food online in Pune </button>
+        <button>Order food online in Kolkatha </button>
+        <button>Order food online in Chennai</button>
+        <button>Order food online in Ahmedabad</button>
+        <button>Order food online in Chandigarh</button>
+        <button>Order food online in Jaipur</button>
+        <button class="show more">Show more </button>
+      </div>
+    </div>
+
+    <div class="cities">
+      <h2>Cities With Groceries Delivery</h2>
+      <div class="cities-places">
+        <button>Order grocery delivery in Bangalore</button>
+        <button>Order grocery delivery in Gurgain </button>
+        <button>Order grocery delivery in Hyderabad</button>
+        <button>Order grocery delivery in Delhi</button>
+        <button>Order grocery delivery in Mumbai</button>
+        <button>Order grocery delivery in Kolkatha</button>
+        <button>Order grocery delivery in pune</button>
+        <button>Order grocery delivery in Chennai</button>
+        <button>Order grocery delivery in Ahmedabad</button>
+        <button>Order grocery delivery in Chandigarh</button>
+        <button>Order grocery delivery in Jaipur</button>
+        <button class="show-more">Show More</button>
+
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="foot section">
+    <div class="foot-container">
+        <div class="foot-logo">
+            <img src="../image/swiggy.svg" alt="Swiggy Logo" width="40" class="fl">
+            <p>&#169; 2025 Swiggy Limited</p>
+        </div>
+     
+       
+        <div class="foot-columns">
+            <div class="foot-colu">
+                <h3>Company</h3><br>
+                <ul>
+                    <li>About Us</li><br>
+                    <li>Swiggy Corporate</li><br>
+                    <li>Careers</li><br>
+                    <li>Team</li><br>
+                    <li>Swiggy One</li><br>
+                    <li>Swiggy Instamart</li><br>
+                    <li>Swiggy Dineout</li><br>
+                    <li>Minis</li><br>
+                    <li>Pyng</li><br>
+                </ul>
+            </div>
+
+            <div class="foot-co">
+                <h3>Contact us</h3><br>
+                <ul>
+                    <li>Help & Support</li><br>
+                    <li>Partner With Us</li><br>
+                    <li>Ride With Us</li><br>
+                </ul>
+                <br><br><br>
+                <h3>Legal</h3><br>
+                <ul>
+                    <li>Terms & Conditions</li><br>
+                    <li>Cookie Policy</li><br>
+                    <li>Privacy Policy</li><br>
+                </ul>
+            </div>
+
+            <div class="foot-col">
+                <h3>Available in:</h3><br>
+                <ul>
+                    <li>Bangalore</li><br>
+                    <li>Gurgaon</li><br>
+                    <li>Hyderabad</li><br>
+                    <li>Delhi</li><br>
+                    <li>Mumbai</li><br>
+                    <li>Pune</li><br>
+                </ul>
+                </div>
+                </div>
+                
+              
+
+            
+            
+            <div class="foot-com">
+                <h3>Life at Swiggy</h3><br>
+                <ul>
+                    <li>Explore With Swiggy</li><br>
+                    <li>Swiggy News</li><br>
+                    <li>Snackables</li><br>
+                </ul>
+                <br><br><br><br>
+                <h3>Social Links</h3>
+                <div class="social-icons"><br>
+                    <img src="../image/lin.png" class="pr">
+                    <img src="../image/inst.webp" class="pr">
+                    <img src="../image/fb.png" class="pr">
+                    <img src="../image/print.png" class="pr">
+                    <img src="../image/twt.png"class="pr">
+                </div>
+            </div>
+        </div>
+    </div>
+ 
+
+    <div class="foot-bottom">
+        <p>For better experience, download the Swiggy app now</p>
+        
+            <img src="../image/appstore.png"alt="App Store" width="140" class="yy">
+            <img src="../image/gplay" alt="Google Play" width="150" class="nn">
+       
+    </div>
+    </footer>
+
+
+
+
+    
+
+
+
+
+     
+
+
+
+           
+         
+
+         </body>
+        
+
+           
+</html>    
